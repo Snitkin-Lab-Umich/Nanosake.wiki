@@ -1,5 +1,3 @@
-## Tools and Parameters
-
 This section describes each tool used in the Nanosake (hybrid assembly) pipeline, along with the key parameters set for each step. The pipeline is orchestrated using Snakemake and leverages Singularity containers for reproducibility.
 
 ### 1. Flye
